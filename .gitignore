@@ -1,0 +1,13 @@
+# Entornos virtuales y caché de Python
+__pycache__/
+*.pyc
+.venv/
+env/
+
+# Carpetas de datos locales descompresas y zips
+datasets_wc26/
+*.zip
+
+# Archivos de configuración de VSCode / Sistema
+.vscode/
+.DS_Store
